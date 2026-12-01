@@ -1,7 +1,7 @@
 plugins {
     java
-    id("org.springframework.boot") version "4.1.2"
-    id("com.diffplug.spotless") version "8.11.0"
+    id("org.springframework.boot") version "4.2.0"
+    id("com.diffplug.spotless") version "8.12.0"
 }
 
 group = "bg.softuni"
@@ -27,7 +27,7 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-validation")
     implementation("org.springframework.boot:spring-boot-starter-websocket")
     implementation("org.springframework.boot:spring-boot-starter-actuator")
-    implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.0")
+    implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
     implementation("com.cloudinary:cloudinary-http5:2.6.0")
     implementation("io.jsonwebtoken:jjwt-api:0.13.0")
     compileOnly("org.projectlombok:lombok")
