@@ -18,7 +18,7 @@ tasks.test {
 }
 
 dependencies {
-    implementation(platform("org.springframework.boot:spring-boot-dependencies:4.1.2"))
+    implementation(platform("org.springframework.boot:spring-boot-dependencies:4.2.0"))
     runtimeOnly("com.mysql:mysql-connector-j")
 
     testImplementation("org.junit.jupiter:junit-jupiter")
